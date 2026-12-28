@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+
+# Testing & linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local databases & artifacts
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+data/
+
+# IDEs / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Security & Hygiene Guardrails
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+token.json
+client_secret*.json
+service-account*.json
+Thumbs.db
+desktop.ini
+
+# Security & local environment hygiene
+*.local.*
+config.local.*
+settings.local.*
+*.log
+node_modules/
+.gemini/
+.agy/
